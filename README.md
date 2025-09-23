@@ -33,25 +33,10 @@
 
 ---
 
-<!--
-## 📈 Статистика
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ecxqua&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ecxqua&layout=compact&theme=radical)
 
----
--->
-<!--
-## ✨ Цитата для вдохновения
-> *“Without hope, we are nothing.”* — Placebo  
-
----
--->
 ## 📫 Контакты
 
 - ✉️ [Telegram](https://t.me/fxksns)  
-<!--
-- 💼 [LinkedIn](https://linkedin.com/in/your_username)  
--->
 
 ---
 ⭐️ *Если тебе тоже близки мои интересы — буду рада общению и сотрудничеству!*
