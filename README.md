@@ -14,7 +14,7 @@
 ## 🛠 Технологии и инструменты
 - **Языки**: Python, SQL, C#  
 - **ML/DS**: NumPy, Pandas, Scikit-learn, TensorFlow  
-- **Веб**: Flask, HTML, CSS, JS (базово)  
+- **Веб**: Flask, HTML, CSS, JS (базово), DRF  
 - **Базы данных**: SQLite, PostgreSQL, SSMS  
 - **Прочее**: Git, Linux
 
