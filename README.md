@@ -46,4 +46,4 @@
 
 ## Связаться со мной
 
-[Telegram @fxksns](https://t.me/fxksns) · [Репозитории](https://github.com/ecxqua?tab=repositories)
+[Telegram](https://t.me/ecxqua) · [Репозитории](https://github.com/ecxqua?tab=repositories)
